@@ -3,7 +3,8 @@ import controller.ControllersInjection
 import io.ktor.server.application.*
 import io.ktor.server.engine.*
 import io.ktor.server.jetty.*
-import org.hl7.fhir.r5.terminologies.client.TerminologyClientContext
+import org.hl7.fhir.standalone.terminology.client.TerminologyClientContext
+
 import org.koin.dsl.module
 import org.koin.ktor.plugin.Koin
 import utils.PackageCacheDownloaderRunnable
