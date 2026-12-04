@@ -23,7 +23,7 @@ A publicly hosted instance: https://validator.fhir.org/
 
 ### Running
 ```bash
-./gradlew run                # Run local server (localhost:8080)
+./gradlew run                # Run local server (localhost:8082, override with KTOR_DEPLOYMENT_DEV_PORT)
 java -jar build/libs/validator-wrapper-jvm-*.jar -startServer   # Full-stack server
 java -jar build/libs/validator-wrapper-jvm-*.jar -gui           # Desktop app mode
 ```
