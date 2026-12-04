@@ -1,4 +1,5 @@
-import org.hl7.fhir.r5.terminologies.client.TerminologyClientContext
+
+import org.hl7.fhir.standalone.terminology.client.TerminologyClientContext
 import org.junit.jupiter.api.AfterEach
 import org.junit.jupiter.api.Test
 import kotlin.test.assertTrue

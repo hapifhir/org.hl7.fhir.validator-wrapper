@@ -11,7 +11,8 @@ import java.lang.reflect.Type
 import kotlin.concurrent.thread
 import model.Preset
 import org.hl7.fhir.services.renderers.RendererFactory
-import org.hl7.fhir.r5.terminologies.client.TerminologyClientContext
+import org.hl7.fhir.standalone.terminology.client.TerminologyClientContext
+
 import utils.logger
 import java.util.*
 import kotlin.collections.ArrayList
