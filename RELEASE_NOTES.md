@@ -1,1 +1,0 @@
-- Fix issue with incorrect TerminologyClientContext being used for settings.
