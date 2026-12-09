@@ -336,6 +336,8 @@ The `fhirCoreVersion` in `gradle.properties` determines which HAPI FHIR validati
 
 - `ENVIRONMENT`: Deployment type (defaults to 'dev'). Check `application.conf` for available types.
 - `PRELOAD_CACHE`: Set to "true" to preload package cache on startup (useful for production)
+- `VALIDATION_RESPONSE_SLICE_INFO_MAX_DEPTH`: Maximum number of nested `sliceInfo` levels kept under each issue in validation responses. Unset keeps all levels; `0` omits `sliceInfo`; `1` keeps each issue's direct slice details only. See `ValidationResponseSerialization.kt`
+- `VALIDATION_RESPONSE_OMIT_HTML`: Set to "true" to omit the `html` and `sliceHtml` fields of issues from validation responses (the plain-text `message` is kept)
 
 ### When Adding New Features
 

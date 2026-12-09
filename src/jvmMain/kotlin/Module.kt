@@ -3,6 +3,8 @@ import controller.debug.debugModule
 import controller.ig.igModule
 import controller.terminology.terminologyModule
 import controller.uptime.uptimeModule
+import controller.validation.ValidationResponseConfig
+import controller.validation.configureValidationMessageSerialization
 import controller.validation.validationModule
 import controller.version.versionModule
 import desktop.launchLocalApp
@@ -90,9 +92,15 @@ fun Application.setup() {
         gzip()
     }
 
+    val validationResponseConfig = ValidationResponseConfig.fromEnvironment()
+    if (!validationResponseConfig.isDefault) {
+        log.info("Trimming validation responses: $validationResponseConfig")
+    }
+
     install(ContentNegotiation) {
         gson {
             setPrettyPrinting()
+            configureValidationMessageSerialization(validationResponseConfig)
         }
     }
 
