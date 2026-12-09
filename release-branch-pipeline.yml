@@ -39,7 +39,7 @@ steps:
 # We need the project version to tag the docker image correctly.
 # This is done through a helper function within the gradle.kts file.
 - bash: |
-   gradle wrapper --gradle-version=6.7
+   ./gradlew wrapper --gradle-version=8.0.2
    echo "##vso[task.setvariable variable=current_version]$(./gradlew -q printVersion)"
    echo "$(current_version)"
 
