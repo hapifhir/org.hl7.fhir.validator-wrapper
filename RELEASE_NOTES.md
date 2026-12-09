@@ -1,0 +1,1 @@
+- Add opt-in `VALIDATION_RESPONSE_SLICE_INFO_MAX_DEPTH` and `VALIDATION_RESPONSE_OMIT_HTML` settings to bound the size of validation responses
